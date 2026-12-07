@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 51,
+    "width": 483,
+    "height": 645,
+    "isRotated": true,
+    "originalWidth": 587,
+    "originalHeight": 645
+  },
+  "imagePath": "image-targets/TrackingImageTest_luminance.png",
+  "metadata": null,
+  "name": "TrackingImageTest",
+  "resources": {
+    "originalImage": "TrackingImageTest_original.png",
+    "croppedImage": "TrackingImageTest_cropped.png",
+    "thumbnailImage": "TrackingImageTest_thumbnail.png",
+    "luminanceImage": "TrackingImageTest_luminance.png"
+  },
+  "created": 1786114697136,
+  "updated": 1786114697136
+}
