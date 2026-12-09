@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 500,
+    "width": 1500,
+    "height": 2000,
+    "isRotated": false,
+    "originalWidth": 2000,
+    "originalHeight": 2000
+  },
+  "imagePath": "image-targets/CoasterFile_luminance.jpg",
+  "metadata": null,
+  "name": "CoasterFile",
+  "resources": {
+    "originalImage": "CoasterFile_original.jpg",
+    "croppedImage": "CoasterFile_cropped.jpg",
+    "thumbnailImage": "CoasterFile_thumbnail.jpg",
+    "luminanceImage": "CoasterFile_luminance.jpg"
+  },
+  "created": 1796846156147,
+  "updated": 1796846471918
+}
